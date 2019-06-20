@@ -1,7 +1,9 @@
+# How to extend the timings metrics for a specific SLAM system?
+
 Within the SLAMBench interface of a SLAM system, you can add customized metrics (Example in the MonoSLAM benchmark). 
 This can be used to share algorithm specific information. You can also divided your algorithm into phases, this can be used to divide your timing in different section (Example in the KFusion benchmark).
 
-How to add phases ?
+## How to add phases ?
 
 When your algorithm follows a sequence of step within the computation, you can divide the process in different section. To do so, first you need to declare phases in the algorithm initialization : 
 
